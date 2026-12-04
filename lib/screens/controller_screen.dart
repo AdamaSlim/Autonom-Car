@@ -16,7 +16,7 @@ class ControllerScreen extends StatelessWidget {
         final landscape =
             MediaQuery.orientationOf(context) == Orientation.landscape;
 
-        final enabled = true;
+        final enabled = state.isConnected && state.isPoweredOn;
 
         return Padding(
           padding: EdgeInsets.fromLTRB(
